@@ -42,3 +42,5 @@ def show_menu():
 
 #call the menu
 show_menu()
+
+command = input(f"{CYAN}Enter command: {RESET}")
