@@ -55,12 +55,12 @@ def list_files():
 
 while True:
     
-    
     command = input(f"{CYAN}cyrus@terminal:{WHITE}$ {RESET}").strip()
     if command == "exit":
         print(f"{YELLOW}Exiting...{RESET}")
         break
     if command == "ls":
         list_files()
+        print("")
         
 
