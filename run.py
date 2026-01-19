@@ -29,7 +29,7 @@ def show_header():
     print(f"{CYAN}  ──────────────────────────────────────────{RESET}")
     print(f"{WHITE}     C o n t r o l  &  A n a l y s i s{RESET}")
     print(f"{CYAN}  ──────────────────────────────────────────{RESET}\n")
-    
+
 #Show menu commands
 def show_menu():
     show_header()
@@ -38,9 +38,29 @@ def show_menu():
     print(f"{YELLOW}2. read <filename>{RESET}")
     print(f"{YELLOW}3. update <filename> <content>{RESET}")
     print(f"{YELLOW}4. delete <filename>{RESET}")
-    print(f"{YELLOW}5. exit{RESET}\n")
+    print(f"{YELLOW}5. To list, use ls{RESET}")
+    print(f"{YELLOW}6. exit{RESET}\n")
+    print
 
 #call the menu
 show_menu()
 
-command = input(f"{CYAN}Enter command: {RESET}")
+def list_files():
+    files = os.listdir('.')
+    print(f"{YELLOW}Files in current directory:{RESET}")
+    for file in files:
+        print(f"{file}",end=' ')
+
+
+
+while True:
+    
+    
+    command = input(f"{CYAN}cyrus@terminal:{WHITE}$ {RESET}").strip()
+    if command == "exit":
+        print(f"{YELLOW}Exiting...{RESET}")
+        break
+    if command == "ls":
+        list_files()
+        
+
