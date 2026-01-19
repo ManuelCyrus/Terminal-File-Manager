@@ -1,2 +1,2 @@
 # Terminal-File-Manager
-Manager files in terminal, 
+Manager files in terminal
